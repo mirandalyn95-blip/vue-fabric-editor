@@ -1,103 +1,373 @@
 
 <!DOCTYPE html>
 <html lang="zh-CN">
-  <head><meta name="wc-api-failover-v1" content="100"><script type="importmap">{"imports":{"/assets/js/index.vue_vue_type_script_setup_true_lang-e6a76d8a.js":"/assets/js/index.vue_vue_type_script_setup_true_lang-fa50a2fcfaa3.js","/assets/js/main-e5f981af.js":"/assets/js/main-agency-c25bfdb9b174.js"},"scopes":{"/assets/js/HomeI18n-a12784ab.js":{"/assets/js/main-e5f981af.js":"/assets/js/agency-web-b8e508ac430b.js"},"/assets/js/useProgressiveCategories-5111ecee.js":{"/assets/js/main-e5f981af.js":"/assets/js/agency-web-b8e508ac430b.js"},"/assets/js/IndexElectron-e28408c1.js":{"/assets/js/main-e5f981af.js":"/assets/js/agency-web-b8e508ac430b.js"},"/assets/js/IndexElectronType-9be125a7.js":{"/assets/js/main-e5f981af.js":"/assets/js/agency-web-b8e508ac430b.js"},"/assets/js/indexAndroid-416b577d.js":{"/assets/js/main-e5f981af.js":"/assets/js/agency-web-b8e508ac430b.js"},"/assets/js/indexAndroid2-472d5f0f.js":{"/assets/js/main-e5f981af.js":"/assets/js/agency-web-b8e508ac430b.js"}}}</script>
-    <meta charset="utf-8">
-    <link rel="preconnect" href="https://api.wcztnew.com" crossorigin>
-    <link rel="dns-prefetch" href="https://api.wcztnew.com">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<!--      <meta http-equiv='Content-Security-Policy' content='upgrade-insecure-requests' />-->
-
-      <title>全新正版旺财作图 ｜全新上线，正式回归！</title><meta name="description" content="唯一正版旺财作图官网|其他都是盗版，谨防病毒|作图选旺财，专业包发财|支持网页版，软件版和手机版使用。用熟悉的编辑方式从现成模板开始，换上你的文字和图片。边编辑、边预览，把脑海里的画面变成可以分享的好图。"><meta name="keywords" content="旺财作图,图册作图,图册,P图,批图,在线作图,图片模板编辑器,银行图片生成,银行作图,海外银行,海外银行生成器,聊天排版,手机界面预览"><meta name="theme-color" content="#08B3BF"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://wcztnew.com/"><link rel="icon" type="image/svg+xml" href="./brand/drawing-tab-rounded.svg"><link rel="apple-touch-icon" sizes="180x180" href="./brand/apple-touch-icon.png"><link rel="manifest" href="./brand/site.webmanifest"><meta property="og:type" content="website"><meta property="og:site_name" content="旺财作图"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="全新正版旺财作图 ｜全新上线，正式回归！"><meta property="og:description" content="唯一正版旺财作图官网|其他都是盗版，谨防病毒|作图选旺财，专业包发财|支持网页版，软件版和手机版使用。用熟悉的编辑方式从现成模板开始，换上你的文字和图片。边编辑、边预览，把脑海里的画面变成可以分享的好图。"><meta property="og:url" content="https://wcztnew.com/"><meta property="og:image" content="https://wcztnew.com/brand/share-wangcai-1c8dbf454359.jpg"><meta property="og:image:width" content="1254"><meta property="og:image:height" content="1254"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="全新正版旺财作图 ｜全新上线，正式回归！"><meta name="twitter:description" content="唯一正版旺财作图官网|其他都是盗版，谨防病毒|作图选旺财，专业包发财|支持网页版，软件版和手机版使用。用熟悉的编辑方式从现成模板开始，换上你的文字和图片。边编辑、边预览，把脑海里的画面变成可以分享的好图。"><meta name="twitter:image" content="https://wcztnew.com/brand/share-wangcai-1c8dbf454359.jpg">
-    <!-- 腾讯地图 SDK 由 locationMap 按需加载，避免冷启动阻塞网络 -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://wcztnew.com/#website","name":"旺财作图","alternateName":"Wangcai Studio","url":"https://wcztnew.com/","inLanguage":["zh-CN","en"]},{"@type":"SoftwareApplication","name":"旺财作图","url":"https://wcztnew.com/welcome.html","applicationCategory":"DesignApplication","operatingSystem":"Web","description":"旺财作图是在线图片模板编辑工具，提供图册作图、P图、银行界面图片生成、海外银行模板、聊天排版与手机界面预览，支持文字图片修改、模板收藏和图片导出。","image":"https://wcztnew.com/brand/og-cover.png"}]}</script>
-  <script>(function firstRoute(scopes,token,assets,preload){
-  try {
-    const path=location.hash.split('?')[0]
-    if(!['','#','#/','#/login','#/login/','#/home','#/home/'].includes(path))return
-    // Progressive enhancement only. Never replace the original import map.
-    // Browsers limited to one map keep the original modules and auth flow.
-    const extra=document.createElement('script')
-    extra.type='importmap'
-    extra.textContent=JSON.stringify({scopes})
-    document.head.appendChild(extra)
-    const signedIn=!!localStorage.getItem(token)
-    if(!signedIn)preload(assets.login)
-    const prepareHome=()=>{
-      if(!/^#\/login\/?(?:\?|$)/.test(location.hash))return
-      // Fetch public static files only. Do not guess which layout is selected.
-      preload(assets.home,true)
-      if((localStorage.getItem('tuce.homeAppearance')||'modern')==='modern')
-        preload(assets.shared,true)
-    }
-    window.addEventListener('wc:login-submit',prepareHome,{once:true})
-    if(signedIn&&!path.startsWith('#/login'))preload(assets.home)
-  } catch { /* Ordinary navigation remains available. */ }
-})({"/assets/js/index-417c1c28.js":{"/assets/js/preload-helper-f834577f.js":"/assets/js/home-first-loader-351004cb5ffb.js"},"/assets/js/main-agency-c25bfdb9b174.js":{"/assets/js/login-risk-353294eef191.js":"/assets/js/login-risk-e97cdf037117.js"},"/assets/js/agency-web-b8e508ac430b.js":{"/assets/js/main-e5f981af.js":"/assets/js/home-first-menu-32bb340e6413.js"}},"c9008d17682b448aaefbcb518c293a49",{"login":["/assets/js/login-risk-e97cdf037117.js","/assets/js/login-agency-663ccd6d04bd.js","/assets/js/localTemplateLibrary-31beb25f.js","/assets/js/HomeI18n-a12784ab.js","/assets/css/HomeI18n-04e5dfa9.css","/assets/js/cacheUtils-db2d53d0.js","/assets/css/login-99ded400.css","/assets/js/agency-web-b8e508ac430b.js","/assets/js/home-first-menu-32bb340e6413.js"],"home":["/assets/js/home-first-loader-351004cb5ffb.js","/assets/js/home-first-menu-32bb340e6413.js","/assets/js/index-a2d14ec9.js","/assets/js/ScrollableTabs-b58dd338.js","/assets/css/ScrollableTabs-eced27d9.css","/assets/js/homeAppearance-74d4b7b7.js","/assets/js/cacheUtils-db2d53d0.js","/assets/js/templateUsage-e9f8a0ab.js","/assets/css/index-ae678730.css","/assets/js/index-417c1c28.js","/assets/css/index-8dff23b3.css"],"shared":["/assets/js/useProgressiveCategories-5111ecee.js","/assets/js/HomeFooterBar-c402e315.js","/assets/js/menuPasswordUtils-2ba9be70.js","/assets/css/menuPasswordUtils-2b269668.css","/assets/css/HomeFooterBar-77f9cc8b.css","/assets/css/useProgressiveCategories-e5ead3f6.css"]},function hint(paths,low=false) {
-  try {
-    const connection=navigator.connection
-    if(connection?.saveData||['slow-2g','2g'].includes(connection?.effectiveType))return
-    const seen=new Set(Array.from(document.getElementsByTagName('link'),l=>l.href))
-    for(const path of paths) {
-      const href=new URL(path,location.origin).href
-      if(seen.has(href))continue
-      const link=document.createElement('link')
-      const style=path.endsWith('.css')
-      link.rel=style?'preload':'modulepreload'
-      if(!link.relList.supports(link.rel))continue
-      if(style)link.as='style'
-      else link.crossOrigin='anonymous'
-      if(low)link.fetchPriority='low'
-      link.href=href
-      link.onerror=()=>link.remove()
-      document.head.appendChild(link)
-      seen.add(href)
-    }
-  } catch { /* A browser without hints keeps Vite's ordinary route loading. */ }
-});</script>
-  <script type="module" crossorigin src="./assets/js/preload-helper-f834577f.js"></script>
-  <script type="module" crossorigin src="./assets/js/main-agency-c25bfdb9b174.js"></script>
-  <link rel="stylesheet" href="./assets/css/main-31032b7e.css">
-  <link rel="stylesheet" href="./assets/css/template-loading-6c02a90e.css">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多型号手机模拟器</title>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;background:#111827;color:white;
+  font-family:Arial,"Microsoft YaHei",sans-serif;
+}
+header{
+  padding:18px;text-align:center;
+  background:#1e293b;font-size:22px;font-weight:bold;
+}
+.workspace{
+  display:flex;justify-content:center;gap:35px;
+  padding:25px;flex-wrap:wrap;
+}
+.panel{
+  width:310px;background:#1e293b;padding:18px;
+  border-radius:14px;height:max-content;
+}
+.panel h3{margin-top:0}
+label{display:block;margin:13px 0 5px;color:#cbd5e1}
+input,select,button{
+  width:100%;padding:10px;border-radius:7px;
+  border:1px solid #475569;background:#334155;
+  color:white;font-size:14px;
+}
+button{
+  background:#2563eb;border:0;margin-top:12px;
+  cursor:pointer;font-weight:bold;
+}
+button:hover{background:#1d4ed8}
+.phone-area{display:flex;justify-content:center}
+.phone{
+  width:375px;height:790px;background:#000;
+  border:9px solid #444;border-radius:48px;
+  overflow:hidden;position:relative;
+  box-shadow:0 15px 50px #0009;
+}
+.phone.android{border-radius:28px}
+.status{
+  height:34px;display:flex;align-items:center;
+  justify-content:space-between;padding:0 19px;
+  font-size:13px;background:#fff;color:#111;
+  position:relative;z-index:5;
+}
+.ios .status{height:45px;padding-top:8px}
+.island{
+  position:absolute;width:105px;height:26px;
+  background:#000;border-radius:20px;
+  left:50%;top:7px;transform:translateX(-50%);
+}
+.android .island{display:none}
+.status-icons{display:flex;gap:6px;align-items:center}
+.browser{
+  height:48px;background:#f1f5f9;
+  display:flex;align-items:center;padding:5px 9px;gap:6px;
+}
+.browser input{
+  background:white;color:#222;border:1px solid #ddd;
+  border-radius:20px;min-width:0;flex:1;padding:9px;
+}
+.browser button{
+  width:48px;margin:0;padding:9px;
+  background:#2563eb;
+}
+.screen{
+  height:calc(100% - 127px);
+  background:white;position:relative;
+}
+.screen iframe{
+  width:100%;height:100%;border:0;background:white;
+}
+.bottom{
+  position:absolute;bottom:0;left:0;width:100%;
+  height:43px;background:white;
+  display:flex;align-items:center;justify-content:center;
+}
+.ios .bottom{height:27px}
+.home-line{
+  width:110px;height:5px;background:#111;border-radius:9px;
+}
+.android .home-line{display:none}
+.android-nav{
+  display:none;position:absolute;bottom:0;
+  width:100%;height:28px;background:#fff;
+  justify-content:space-around;align-items:center;
+  color:#222;font-size:19px;
+}
+.android .android-nav{display:flex}
+#notice{
+  font-size:12px;color:#94a3b8;margin-top:10px;
+}
+@media(max-width:700px){
+ .workspace{padding:12px}
+ .phone{width:min(375px,90vw);height:720px}
+ .panel{width:min(100%,375px)}
+}
+</style>
 </head>
-  <body>
+<body>
 
-    <style>
-      #startup-loader{--boot-bg:#f4f7fb;--boot-text:#263c55;--boot-muted:#8494a7;position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#d9f4f366,transparent 55%),var(--boot-bg);color:var(--boot-text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;transition:opacity .38s ease,visibility .38s ease;overflow:hidden}
-      #startup-loader[data-dark="true"]{--boot-bg:#152033;--boot-text:#e2edf8;--boot-muted:#8ea3bc;background:radial-gradient(ellipse at 50% 45%,#237c8430,transparent 55%),var(--boot-bg)}
-      #startup-loader.leaving{opacity:0;visibility:hidden;pointer-events:none}
-      .boot-content{text-align:center;position:relative;width:min(280px,80vw)}
-      .boot-orbit{width:108px;height:108px;margin:0 auto 26px;position:relative;display:grid;place-items:center}
-      .boot-orbit:before,.boot-orbit:after{content:"";position:absolute;inset:0;border:1px solid #1fc7c52b;border-radius:50%;border-top-color:#16b8bb;animation:boot-spin 2.4s linear infinite}
-      .boot-orbit:after{inset:10px;border-color:#759cff28;border-bottom-color:#759cff;animation-direction:reverse;animation-duration:3.6s}
-      .boot-mark{width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 4px 14px #1fc7c533);animation:boot-breathe 2.4s ease-in-out infinite}
-      .boot-title{font-size:17px;font-weight:600;letter-spacing:.3px;margin:0 0 9px}
-      .boot-subtitle{font-size:12px;line-height:20px;color:var(--boot-muted);margin:0}
-      .boot-track{height:3px;width:128px;border-radius:3px;background:#92a8bd22;overflow:hidden;margin:22px auto 0}
-      .boot-track:after{content:"";display:block;height:100%;width:60%;background:linear-gradient(90deg,transparent,#19bebc,#789aff,transparent);animation:boot-flow 1.6s ease-in-out infinite}
-      .boot-retry{display:none;margin:18px auto 0;padding:7px 14px;border:1px solid #8da8bf55;border-radius:8px;background:transparent;color:var(--boot-text);font-size:12px;cursor:pointer}
-      @keyframes boot-spin{to{transform:rotate(360deg)}}@keyframes boot-breathe{50%{transform:scale(.92);opacity:.72}}@keyframes boot-flow{from{transform:translateX(-110%)}to{transform:translateX(180%)}}
-      @media(prefers-reduced-motion:reduce){.boot-orbit:before,.boot-orbit:after,.boot-mark,.boot-track:after{animation:none}#startup-loader{transition:none}}
-    </style>
-    <div id="startup-loader" role="status" aria-live="polite" aria-label="正在加载">
-      <div class="boot-content"><div class="boot-orbit"><img class="boot-mark" src="./brand/logo-mark-128.png" alt="旺财作图 Logo" width="42" height="42"></div><h1 class="boot-title">正在准备工作台</h1><p class="boot-subtitle">加载资源中，即将就绪</p><div class="boot-track"></div><button class="boot-retry" type="button">重新加载</button></div>
-    </div>
-    <script>
-      (() => {
-        const loader = document.getElementById('startup-loader');
-        async function loaderKey(){const token=localStorage.getItem('c9008d17682b448aaefbcb518c293a49');if(token&&!location.hash.startsWith('#/login')){const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(token));return 'customer:'+Array.from(new Uint8Array(digest)).map(n=>n.toString(16).padStart(2,'0')).join('')}const code=new URLSearchParams(location.search).get('agency')||new URLSearchParams(location.hash.split('?')[1]||'').get('agency');return /^[a-f0-9]{32}$/.test(code||'')?'entry:'+code:''}
-        loaderKey().then(key=>{if(!key)return;const source=sessionStorage.getItem('tuce.loading-logo:'+key);if(!source)return;const url=new URL(source,location.origin);if(![location.origin,'https://wcztdl.com','https://agent.wcztnew.com'].includes(url.origin)||!['http:','https:'].includes(url.protocol)||!/^\/api\/content\/wangcai\/images\/[a-f0-9-]{36}\.(png|jpg)$/.test(url.pathname))return;const image=new Image();image.onload=()=>{const mark=loader.querySelector('.boot-mark');if(mark&&loader.isConnected&&!window.__tuceLoadingBrandResolved)mark.src=url.href};image.src=url.href}).catch(()=>{});
-        let english = false;
-        try { english = localStorage.getItem('tuce.uiLocale') === 'en'; loader.dataset.dark = String(localStorage.getItem('themeModeAll') === 'dark' || (localStorage.getItem('themeModeAll') !== 'light' && localStorage.getItem('darkModeAll') === '1')); } catch (_) {}
-        const title = loader.querySelector('.boot-title'), subtitle = loader.querySelector('.boot-subtitle'), retry = loader.querySelector('.boot-retry');
-        if (english) { title.textContent = 'Preparing your workspace'; subtitle.textContent = 'Loading resources. Almost ready.'; retry.textContent = 'Reload'; loader.setAttribute('aria-label', 'Loading'); }
-        retry.addEventListener('click', () => location.reload());
-        const slowTimer = setTimeout(() => { subtitle.textContent = english ? 'Loading is taking longer. You can try again.' : '加载时间较长，可以尝试重新加载'; retry.style.display = 'inline-block'; }, 12000);
-        window.addEventListener('tuce:app-ready', () => { clearTimeout(slowTimer); requestAnimationFrame(() => { loader.classList.add('leaving'); setTimeout(() => loader.remove(), 420); }); }, { once: true });
-      })();
-    </script>
-    <noscript><h1>旺财作图 · 在线图片模板编辑器</h1><p>旺财作图是在线图片模板编辑工具，提供图册作图、P图、银行界面图片生成、海外银行模板、聊天排版与手机界面预览，支持文字图片修改、模板收藏和图片导出。</p><a href="/welcome.html">了解旺财作图</a> · <a href="/templates.html">查看模板分类目录</a></noscript><div id="app"></div>
-    
-  </body>
+<header>多品牌手机模拟器</header>
+
+<div class="workspace">
+
+<div class="panel">
+<h3>手机设置中心</h3>
+
+<label>手机系统</label>
+<select id="system" onchange="changeSystem()">
+<option value="ios">Apple iOS</option>
+<option value="android">Android</option>
+</select>
+
+<label>手机型号</label>
+<select id="model" onchange="changeModel()">
+<option>iPhone 17 Pro Max</option>
+<option>iPhone 17 Pro</option>
+<option>iPhone 17</option>
+<option>iPhone 16 Pro Max</option>
+<option>iPhone 16 Pro</option>
+<option>iPhone 16</option>
+<option>iPhone 15 Pro Max</option>
+<option>iPhone 15 Pro</option>
+<option>iPhone 15</option>
+</select>
+
+<label>自定义手机型号</label>
+<input id="customModel" placeholder="输入自定义型号">
+
+<label>显示时间</label>
+<input id="clock" value="9:41">
+
+<label>运营商 / 信号源名称</label>
+<input id="carrier" value="5G">
+
+<label>网络类型</label>
+<select id="network">
+<option>5G</option>
+<option>4G</option>
+<option>LTE</option>
+<option>3G</option>
+<option>Wi-Fi</option>
+</select>
+
+<label>信号格数</label>
+<select id="signal">
+<option value="5">满格</option>
+<option value="4">四格</option>
+<option value="3">三格</option>
+<option value="2">两格</option>
+<option value="1">一格</option>
+<option value="0">无信号</option>
+</select>
+
+<label>电池电量</label>
+<input type="range" id="battery" min="0" max="100" value="100">
+<div id="batteryValue">100%</div>
+
+<button onclick="applySettings()">应用手机设置</button>
+
+<hr style="border-color:#475569;margin-top:20px">
+
+<h3>网址控制</h3>
+<label>输入网址</label>
+<input id="urlInput" placeholder="https://example.com">
+<button onclick="openWebsite()">打开网址</button>
+<button onclick="goBack()">返回上一页</button>
+<button onclick="reloadPage()">刷新网页</button>
+
+<hr style="border-color:#475569;margin-top:20px">
+
+<h3>截图功能</h3>
+<button onclick="takeScreenshot()">截图并保存 PNG</button>
+
+<div id="notice">
+提示：外部网页是否允许嵌入，由目标网站决定。
+</div>
+</div>
+
+<div class="phone-area">
+<div class="phone ios" id="phone">
+
+<div class="status">
+<span id="timeDisplay">9:41</span>
+<div class="island"></div>
+<div class="status-icons">
+<span id="signalDisplay">▂▄▆█</span>
+<span id="networkDisplay">5G</span>
+<span>▰</span>
+<span id="batteryDisplay">100%</span>
+</div>
+</div>
+
+<div class="browser">
+<span style="color:#333">◉</span>
+<input id="addressBar" value="https://example.com">
+<button onclick="openWebsite()">前往</button>
+</div>
+
+<div class="screen">
+<iframe id="webFrame"
+src="about:blank"
+title="手机网页模拟区域"></iframe>
+</div>
+
+<div class="bottom">
+<div class="home-line"></div>
+</div>
+
+<div class="android-nav">
+<span>◁</span>
+<span>○</span>
+<span>□</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<script>
+const models={
+ ios:[
+ "iPhone 17 Pro Max","iPhone 17 Pro","iPhone 17",
+ "iPhone 16 Pro Max","iPhone 16 Pro","iPhone 16",
+ "iPhone 15 Pro Max","iPhone 15 Pro","iPhone 15"
+ ],
+ android:[
+ "Samsung Galaxy S26 Ultra",
+ "Samsung Galaxy S26+",
+ "Samsung Galaxy S26",
+ "Xiaomi 17 Ultra",
+ "Xiaomi 17 Pro",
+ "Huawei Mate 80 Pro",
+ "Huawei Pura 80",
+ "OPPO Find X9 Pro",
+ "vivo X300 Pro",
+ "Google Pixel 10 Pro",
+ "OnePlus 15",
+ "自定义 Android 手机"
+ ]
+};
+
+function changeSystem(){
+ const system=document.getElementById("system").value;
+ const model=document.getElementById("model");
+ const phone=document.getElementById("phone");
+
+ model.innerHTML="";
+ models[system].forEach(name=>{
+   let option=document.createElement("option");
+   option.textContent=name;
+   model.appendChild(option);
+ });
+
+ phone.className="phone "+system;
+ changeModel();
+}
+
+function changeModel(){
+ const system=document.getElementById("system").value;
+ const phone=document.getElementById("phone");
+ const model=document.getElementById("model").value;
+
+ phone.dataset.model=
+ document.getElementById("customModel").value.trim() || model;
+
+ phone.className="phone "+system;
+}
+
+function applySettings(){
+ document.getElementById("timeDisplay").textContent=
+ document.getElementById("clock").value;
+
+ document.getElementById("networkDisplay").textContent=
+ document.getElementById("network").value;
+
+ document.getElementById("batteryDisplay").textContent=
+ document.getElementById("battery").value+"%";
+
+ document.getElementById("batteryValue").textContent=
+ document.getElementById("battery").value+"%";
+
+ const count=Number(document.getElementById("signal").value);
+ const bars=["▂","▄","▆","█"];
+ document.getElementById("signalDisplay").textContent=
+ bars.map((bar,i)=>i<count?bar:"▁").join("");
+
+ document.getElementById("carrier").dataset.value=
+ document.getElementById("carrier").value;
+
+ changeModel();
+}
+
+function normalizeUrl(value){
+ let url=value.trim();
+ if(!url)return null;
+ if(!/^https?:\/\//i.test(url))url="https://"+url;
+ try{
+  const parsed=new URL(url);
+  if(!["http:","https:"].includes(parsed.protocol))return null;
+  return parsed.href;
+ }catch(e){return null}
+}
+
+function openWebsite(){
+ const input=document.getElementById("urlInput");
+ const bar=document.getElementById("addressBar");
+ const value=input.value.trim() || bar.value;
+ const url=normalizeUrl(value);
+ if(!url){
+  alert("请输入正确的网址");
+  return;
+ }
+ input.value=url;
+ bar.value=url;
+ document.getElementById("webFrame").src=url;
+}
+
+function goBack(){
+ try{
+  document.getElementById("webFrame").contentWindow.history.back();
+ }catch(e){
+  alert("当前网页不允许访问内部历史记录");
+ }
+}
+
+function reloadPage(){
+ document.getElementById("webFrame").src=
+ document.getElementById("webFrame").src;
+}
+
+document.getElementById("addressBar").addEventListener("keydown",e=>{
+ if(e.key==="Enter"){
+  document.getElementById("urlInput").value=e.target.value;
+  openWebsite();
+ }
+});
+
+document.getElementById("battery").addEventListener("input",e=>{
+ document.getElementById("batteryValue").textContent=e.target.value+"%";
+});
+
+async function takeScreenshot(){
+ const phone=document.getElementById("phone");
+ try{
+  const canvas=await html2canvas(phone,{
+   scale:3,
+   backgroundColor:null,
+   useCORS:true,
+   allowTaint:false,
+   logging:false
+  });
+  const link=document.createElement("a");
+  link.download="手机模拟器截图.png";
+  link.href=canvas.toDataURL("image/png");
+  link.click();
+ }catch(e){
+  alert("截图失败，可能是网页跨域或浏览器安全限制。");
+ }
+}
+
+applySettings();
+</script>
+</body>
 </html>
